@@ -1,0 +1,10 @@
+LICENSE
+README.md
+pyproject.toml
+src/esb/__init__.py
+src/esb.egg-info/PKG-INFO
+src/esb.egg-info/SOURCES.txt
+src/esb.egg-info/dependency_links.txt
+src/esb.egg-info/requires.txt
+src/esb.egg-info/top_level.txt
+tests/test_setup.py
