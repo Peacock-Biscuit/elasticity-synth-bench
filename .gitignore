@@ -7,6 +7,10 @@
 .idea/
 .vscode/
 
+# Python
+__pycache__/
+*.py[cod]
+
 # Generated data and experiment outputs (reproducible from code + configs)
 data/
 results/*
